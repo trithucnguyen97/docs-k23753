@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wiki-s2qqtf.koi888.xyz/sitemap.xml
